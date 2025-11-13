@@ -1,0 +1,21 @@
+# Archivos de Build
+/build
+/app/build
+
+# Archivos de configuración local
+/local.properties
+
+# --- ¡LO MÁS IMPORTANTE! ---
+# Ignora el archivo que contiene nuestra API Key secreta
+/secrets.properties
+# -------------------------
+
+# Archivos de IDE (Android Studio)
+.gradle
+.idea/
+*.iml
+*.ids
+
+# Archivos de Sistema Operativo
+.DS_Store
+Thumbs.db
